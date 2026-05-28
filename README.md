@@ -7,7 +7,7 @@
 
 ---
 
-## 📌 Présentation
+## Présentation
 
 Ce projet a pour objectif de développer une application Android capable de :
 
@@ -18,7 +18,7 @@ Ce projet a pour objectif de développer une application Android capable de :
 
 ---
 
-## 🏗️ Architecture du Projet
+## Architecture du Projet
 
 ```text
 TP11/
@@ -39,7 +39,7 @@ TP11/
 
 ---
 
-## ⚙️ Technologies Utilisées
+## Technologies Utilisées
 
 ### Partie Mobile
 - Java
@@ -55,7 +55,7 @@ TP11/
 
 ---
 
-## 📱 Fonctionnalités
+## Fonctionnalités
 
 - ✅ Récupération des coordonnées GPS
 - ✅ Affichage des informations de localisation
@@ -66,7 +66,7 @@ TP11/
 
 ---
 
-## 🗄️ Base de Données MySQL
+## Base de Données MySQL
 
 ```sql
 CREATE DATABASE IF NOT EXISTS localisation
@@ -86,7 +86,7 @@ CREATE TABLE position (
 
 ---
 
-## 🖥️ Backend PHP
+##  Backend PHP
 
 ```text
 localisation/
@@ -108,7 +108,7 @@ localisation/
 
 ---
 
-## 📲 Partie Android
+## Partie Android
 
 ### Permissions — `AndroidManifest.xml`
 
@@ -127,7 +127,7 @@ implementation 'com.android.volley:volley:1.2.1'
 
 ---
 
-## 🧠 Fonctionnement
+## Fonctionnement
 
 1. Le smartphone récupère une nouvelle position GPS
 2. Les coordonnées sont affichées à l'écran
@@ -175,7 +175,7 @@ SELECT * FROM position;
 
 ---
 
-## 📚 Concepts Utilisés
+## Concepts Utilisés
 
 - Android GPS & Permissions
 - Volley HTTP
@@ -185,6 +185,6 @@ SELECT * FROM position;
 
 ---
 
-## 👩‍💻 Auteure
+##  Auteure
 
 **Chaimaa ELGADAOUI**
