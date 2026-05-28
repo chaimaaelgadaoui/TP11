@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">TP11</string>
+    <string name="label_live_location">LOCALISATION EN DIRECT</string>
+    <string name="app_title">GPS Tracker</string>
+    <string name="gps_active_signal">Signal GPS actif</string>
+    <string name="waiting_position">En attente de position...</string>
+    <string name="latitude_label">LATITUDE</string>
+    <string name="longitude_label">LONGITUDE</string>
+    <string name="btn_start">DÉMARRER</string>
+    <string name="server_sync_info">Données envoyées au serveur</string>
+    <string name="pulsing_dot">●</string>
+</resources>
